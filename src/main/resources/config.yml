@@ -1,0 +1,5 @@
+# Set to true to enable the dupe, false to disable it
+enabled: true
+
+# Time window in milliseconds between spinning and breaking the item frame (250ms = 5 game ticks)
+window-ms: 250
